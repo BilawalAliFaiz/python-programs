@@ -1,0 +1,18 @@
+# write a program to check weather number is prime or not
+# Program to check if a number is Prime or Not
+
+num = int(input("Enter a number: "))
+
+if num <= 1:
+    print(num, "is not a Prime number")
+else:
+    is_prime = True
+    for i in range(2, num):
+        if num % i == 0:
+            is_prime = False
+            break
+
+    if is_prime:
+        print(num, "is a Prime number")
+    else:
+        print(num, "is not a Prime number")
